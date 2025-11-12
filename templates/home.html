@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>  
+<head>
+    <title>Wildfire Prediction</title>
+</head>
+<body>
+    <h1>Wildfire Prediction Form</h1>
+<form method="POST" action="/predict">
+    <label for="temperature">Temperature</label><br>
+    <input type="number" id="temperature" name="Temperature" step="any" required><br>
+    
+    <label for="rh">RH</label><br>
+    <input type="number" id="rh" name="RH" step="any" required><br>
+
+    <label for="ws">Ws</label><br>
+    <input type="number" id="ws" name="Ws" step="any" required><br>
+
+    <label for="rain">Rain</label><br>
+    <input type="number" id="rain" name="Rain" step="any" required><br>
+
+    <label for="ffmc">FFMC</label><br>
+    <input type="number" id="ffmc" name="FFMC" step="any" required><br>
+
+    <label for="dmc">DMC</label><br>
+    <input type="number" id="dmc" name="DMC" step="any" required><br>
+
+
+    <label for="isi">ISI</label><br>
+    <input type="number" id="isi" name="ISI" step="any" required><br>
+
+    <label for="classes">Classes</label><br>
+    <input type="text" id="classes" name="Classes" required><br>
+
+    <label for="region">Region</label><br>
+    <input type="text" id="region" name="Region" required><br><br>
+
+    <button type="submit">Predict</button>
+</form>
+<h2>{{ prediction_text }}</h2>
+
+</body>
+</html>
+
+
+    
